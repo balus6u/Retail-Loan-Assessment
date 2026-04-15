@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Canara Loan Eligibility",
+    "slug": "canara-loan-eligibility",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#003087"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#003087"
+      },
+      "package": "com.canarabank.loaneligibility",
+      "versionCode": 1
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "platforms": ["android", "ios", "web"]
+  }
+}
